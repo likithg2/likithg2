@@ -6,7 +6,8 @@ test('each graphic has an accessible label and a repository destination',()=>{
   for(const [file,repo] of [['pi','PiConnect'],['agri','AgriShield'],['nutri','NutriVisionAI']]) {
     assert.ok(md.includes('href="https://github.com/likithg2/'+repo+'"><img src="./'+file+'.svg"'));
   }
-  assert.equal(md.match(/alt="[^"]+"/g)?.length,5);
+  assert.equal(md.match(/alt="[^"]+"/g)?.length,10);
+  assert.equal(md.split('src="./activity.svg"').length,2);
   assert.doesNotMatch(md,/mailto:|tel:|drive\.google\.com|\.pdf/i);
 });
 test('all three illustrations animate locally with static fallbacks',()=>{
