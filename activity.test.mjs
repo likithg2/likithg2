@@ -18,5 +18,9 @@ test('profile artwork is self contained and respects motion preferences',()=>{
     assert.match(src,/prefers-reduced-motion/);
     assert.doesNotMatch(src,/<script|href=|foreignObject/i);
   }
-  assert.ok(readFileSync('activity.svg','utf8').split('<rect ').length>=351);
+  const scene=readFileSync('activity.svg','utf8');
+  const active=Number(scene.match(/(\d+) ACTIVE DAYS/)[1]);
+  assert.equal(scene.split('class="pellet"').length-1,active);
+  assert.ok(scene.includes('@keyframes slither'));
+  assert.ok(scene.split('<rect ').length<30);
 });
