@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="290" viewBox="0 0 400 290" role="img">
+<title>AgriShield · VISION · FASTAPI</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#b7e898" stop-opacity=".18"/><stop offset="1" stop-color="#b7e898" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.4" fill="#c3bce6" opacity=".13"/></pattern>
+</defs>
+<style>
+@keyframes send{0%{transform:translateX(0);opacity:0}15%,85%{opacity:1}100%{transform:translateX(92px);opacity:0}}
+@keyframes scan{0%,100%{transform:translateY(-49px)}50%{transform:translateY(49px)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes blink{50%{opacity:.35}}
+.send{animation:send 2.8s ease-in-out infinite}.back{animation:send 2.8s ease-in-out infinite reverse;animation-delay:-1s}
+.scan{animation:scan 4s ease-in-out infinite}.turn{transform-origin:200px 110px;animation:turn 22s linear infinite}.light{animation:blink 2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="400" height="290" rx="22" fill="#111630"/>
+<rect width="400" height="290" rx="22" fill="url(#dots)"/>
+<ellipse cx="200" cy="110" rx="199" ry="157" fill="url(#glow)"/>
+<path d="M353 43l19-19m-17 0h17v17" stroke="#b7e898" fill="none" stroke-width="3" stroke-linecap="round"/>
+
+<g stroke="#b7e898" fill="none" stroke-width="4" stroke-linecap="round"><path d="M119 65V39h26m110 0h26v26m0 82v26h-26m-110 0h-26v-26"/></g>
+<path d="M200 72C121 40 124 154 188 159Q199 156 213 159C276 152 278 43 200 72Z" fill="#e76460"/>
+<path d="M200 72C144 53 133 119 169 140Q206 163 238 120Q262 64 200 72" fill="#ff8d6c"/>
+<path d="M200 72Q193 52 204 45M200 73L173 63 191 77 176 88 202 80 224 91 212 74 231 63Z" fill="#93d780" stroke="#99d787" stroke-width="6" stroke-linejoin="round"/>
+<path d="M167 94q-8 8-6 19" stroke="#ffd2a1" stroke-width="8" stroke-linecap="round" fill="none"/>
+<g class="scan"><path d="M109 106h182" stroke="#bdffaf" stroke-width="12" opacity=".22"/><path d="M109 106h182" stroke="#e5ffd0" stroke-width="3"/></g>
+<text text-anchor="middle" x="200" y="232" font-family="Arial,sans-serif" font-weight="700" font-size="34" fill="#fff8ef">AgriShield</text>
+<text text-anchor="middle" x="200" y="267" font-family="monospace" font-size="18" letter-spacing="2" fill="#b7e898">VISION · FASTAPI</text>
+</svg>
