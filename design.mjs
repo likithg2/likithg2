@@ -1,0 +1,49 @@
+import {writeFileSync} from 'node:fs';
+
+const themes={
+  light:{paper:'#f2f4ee',mist:'#dce8e5',ink:'#314745',muted:'#4b6866',line:'#588e88',blue:'#657d9a'},
+  dark:{paper:'#202c32',mist:'#2b3e44',ink:'#dfebe7',muted:'#afc8c2',line:'#8bbcb3',blue:'#94abc9'}
+};
+
+function ribbon(n) {
+  const t=n/38;
+  const y=155+t*140;
+  const top=35+205*t;
+  return `<path d="M320 ${y} C535 ${y-80}, 570 ${360-230*t}, 718 ${167+t*77} S890 ${top-114}, 1030 ${top+30} S1260 ${228-t*322}, 1380 125"/>`;
+}
+function banner(c,phone) {
+  const [w,h]=phone?[700,294]:[1200,296];
+  const left=phone?38:63;
+  const wave=phone?'translate(249 32) scale(.45 .8)':'translate(0 0)';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img">
+<title>Likith G · Bengaluru, India · Java, full stack and applied ML</title>
+<defs>
+<linearGradient id="paper"><stop stop-color="${c.paper}"/><stop offset="1" stop-color="${c.mist}"/></linearGradient>
+<linearGradient id="lines" gradientUnits="userSpaceOnUse" x1="448" x2="1230">
+<stop stop-color="${c.line}" stop-opacity="0"/><stop offset=".35" stop-color="${c.line}" stop-opacity=".57"/><stop offset=".74" stop-color="${c.blue}" stop-opacity=".73"/><stop offset="1" stop-color="${c.line}" stop-opacity=".42"/>
+</linearGradient>
+<clipPath id="frame"><rect width="${w}" height="${h}" rx="17"/></clipPath>
+<style>
+@keyframes drift {from{transform:translate(-18px,6px)}to{transform:translate(14px,-9px)}}
+.thread{animation:drift 16s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){.thread{animation:none}}
+</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="${w}" height="${h}" fill="url(#paper)"/>
+<g transform="${wave}" fill="none" stroke="url(#lines)" stroke-width="1.6">
+${Array.from({length:39},(_,i)=>'<g class="thread" style="animation-delay:-'+(i*.39).toFixed(2)+'s">'+ribbon(i)+'</g>').join('\n')}
+</g>
+<g transform="translate(${left} 0)">
+<text y="65" font-size="${phone?23:19}" fill="${c.muted}" font-family="monospace" letter-spacing="3">BENGALURU, INDIA</text>
+<text x="-4" y="178" fill="${c.ink}" font-size="${phone?94:106}" font-family="Georgia,serif" letter-spacing="-4">Likith G</text>
+<text y="241" font-size="${phone?27:26}" font-family="Arial,sans-serif" fill="${c.muted}">Java   /  Full stack   /  Applied ML</text>
+</g>
+</g></svg>\n`;
+}
+
+for(const [theme,colors] of Object.entries(themes)) {
+  for(const phone of [false,true]) {
+    writeFileSync('header-'+theme+(phone?'-mobile':'')+'.svg',banner(colors,phone));
+  }
+}

@@ -1,79 +1,39 @@
-<img width="100%" src="./bengaluru.svg" alt="Likith G · Bengaluru · Java, AI and machine learning, full-stack development">
-
-<p align="center">
-<a href="https://likithg-portfolio.vercel.app/"><img width="32%" src="./portfolio.svg" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/likithg2/"><img width="32%" src="./linkedin.svg" alt="LinkedIn"></a>
-<a href="https://github.com/likithg2/Leetcode-Problems"><img width="32%" src="./practice.svg" alt="Java practice"></a>
-</p>
-
-**Hey, I’m Likith.** I build tools that help people control a Raspberry Pi, spot spoiled produce and make better use of what’s in the fridge.
-
 <picture>
-  <source media="(max-width: 700px)" srcset="./journey-phone.svg">
-  <img width="100%" src="./journey.svg" alt="B.E. Computer Science at Bangalore Institute of Technology, 2023–2027. Android Developer Intern at InnovationHub Technologies, September–November 2025. NCC B and C certificates.">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./header-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./header-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <img width="100%" src="./header-light.svg" alt="Likith G · Bengaluru, India · Java, full stack and applied machine learning">
 </picture>
 
-<details>
-<summary><strong>My internship and life beyond code</strong></summary>
+I’m a computer science student at **Bangalore Institute of Technology**, graduating in 2027. I build software for connected devices and use computer vision to study food quality and nutrition.
 
-During my Android internship at **InnovationHub Technologies Pvt. Ltd.** in Bengaluru, I worked on PiConnect, a Kotlin app for controlling a Raspberry Pi. I built two-way file transfers with live progress, added remote file management and worked on automatic reconnection over SSH.
+[Portfolio](https://likithg-portfolio.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/likithg2/) &nbsp; · &nbsp; [Java practice](https://github.com/likithg2/Leetcode-Problems)
 
-Outside engineering, I completed three years of National Cadet Corps training, earned the B and C certificates and attended two camps. I also volunteered at Ambition, a 24-hour national hackathon with around 80 teams.
+### Experience
 
-</details>
+**Android Developer Intern · InnovationHub Technologies** &nbsp; · &nbsp; Sep–Nov 2025
 
-<br>
+I worked on [PiConnect](https://github.com/likithg2/PiConnect), a Kotlin app for controlling a Raspberry Pi from a phone. I built two-way file transfers with live progress and worked on reconnecting interrupted SSH sessions.
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./skills-phone.svg">
-  <img width="100%" src="./skills.svg" alt="Languages, web frameworks, databases, machine learning libraries and development tools">
-</picture>
+### Selected work
 
-<details>
-<summary><strong>Browse my toolkit as text</strong></summary>
+**[AgriShield](https://github.com/likithg2/AgriShield)** &nbsp; · &nbsp; [Live demo](https://agrishield-app.vercel.app/)<br>
+I trained MobileNetV2 on 4,680 images to distinguish fresh vegetables from spoiled ones. The model reached **95.94% accuracy** on my evaluation set. I also built the FastAPI backend for predictions, shipments and warehouse tracking.
 
-- **Languages** · Java, Python, JavaScript, Kotlin, SQL and C
-- **Web** · React, Node.js, Express, FastAPI, Tailwind CSS, HTML and CSS
-- **Data and ML** · MySQL, MongoDB, TensorFlow, Keras, XGBoost, SQLAlchemy and Sequelize
-- **Development** · Git, Linux, Postman, SSH, Vercel, Android Studio and Codex
+**[NutriVision AI](https://github.com/likithg2/NutriVisionAI)** &nbsp; · &nbsp; [Live demo](https://nutrivision-ai-app.vercel.app/)<br>
+I connected food image analysis to a meal log and pantry inventory. The app estimates up to 29 nutritional indicators and flags ingredients within three days of expiry.
 
-</details>
+### Technical skills
 
-<br>
-
-<p align="center">
-<a href="https://github.com/likithg2/PiConnect"><img src="./pi.svg" width="32%" alt="PiConnect · Android and Raspberry Pi file transfers"></a>
-<a href="https://github.com/likithg2/AgriShield"><img src="./agri.svg" width="32%" alt="AgriShield · Vegetable freshness classification"></a>
-<a href="https://github.com/likithg2/NutriVisionAI"><img src="./nutri.svg" width="32%" alt="NutriVision AI · Food recognition and inventory"></a>
-</p>
+**Languages** &nbsp; Java, Python, Kotlin, JavaScript, SQL, C<br>
+**Applications** &nbsp; React, Node.js, Express, FastAPI, Android Studio<br>
+**Data and ML** &nbsp; MySQL, MongoDB, TensorFlow, Keras, XGBoost
 
 <details>
-<summary><strong>PiConnect</strong> · Controlling a Raspberry Pi from a phone</summary>
+<summary>More about my work and training</summary>
 
-I added a Bluetooth RFCOMM keyboard with ten buttons supporting twenty character inputs. I also worked on two device discovery methods, six file operations over SFTP and four viewers supporting sixteen file formats.
-
-[Explore the Kotlin code](https://github.com/likithg2/PiConnect)
-
-</details>
-
-<details>
-<summary><strong>AgriShield</strong> · What can a vegetable photo tell us?</summary>
-
-I trained MobileNetV2 on **4,680 images** across eight vegetable classes. It reached **95.94% accuracy** and **95.88% macro F1** on my evaluation set.
-
-I used XGBoost, Random Forest and Gradient Boosting for spoilage risk classification. The shelf life model had a mean absolute error of 0.63 days. I built a FastAPI backend for predictions, shipment tracking and warehouse management.
-
-[Try AgriShield](https://agrishield-app.vercel.app/) · [Source code](https://github.com/likithg2/AgriShield)
-
-</details>
-
-<details>
-<summary><strong>NutriVision AI</strong> · From a food photo to a meal log</summary>
-
-I connected AI food analysis with meal logging and pantry inventory. The app estimates up to **29 nutritional indicators** and checks inventory daily to flag items due to expire within three days.
-
-The React app uses USDA FoodData Central. Two image analysis workflows use Gemini Vision with configurable NVIDIA Nemotron and OpenAI integrations. The Node.js and Express backend handles email, push and in-app alerts.
-
-[Try NutriVision AI](https://nutrivision-ai-app.vercel.app/) · [Source code](https://github.com/likithg2/NutriVisionAI)
+- **Connected devices** · I added Bluetooth keyboard controls and integrated four file viewers in PiConnect.
+- **Machine learning** · My AgriShield shelf life model had a mean absolute error of 0.63 days. I used XGBoost, Random Forest and Gradient Boosting to classify spoilage risk.
+- **Community** · I earned NCC B and C certificates over three years of training and volunteered at Ambition, a 24-hour national hackathon.
 
 </details>

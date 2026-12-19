@@ -1,3 +1,5 @@
-# Updating the GitHub profile
+# Profile maintenance
 
-GitHub displays README.md on the account overview. All animations are local SVGs. Run node art.mjs to regenerate the banner, node illustrations.mjs for the three illustrations and node panels.mjs for the skills, navigation and experience panels. Run node --test before pushing.
+The README uses one animated header. GitHub chooses a local SVG for the visitor’s display width and color preference. The lines stop moving when the visitor requests reduced motion. GitHub provides the only contribution calendar.
+
+Edit design.mjs, regenerate with node design.mjs and check the result with node --test. Keep contact information and private documents out of the repository.

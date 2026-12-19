@@ -13,6 +13,4 @@ jobs:
         with:
           persist-credentials: false
       - run: node --test
-      - run: node art.mjs && git diff --exit-code bengaluru.svg
-      - run: node illustrations.mjs && git diff --exit-code pi.svg agri.svg nutri.svg
-      - run: node panels.mjs && git diff --exit-code skills*.svg journey*.svg portfolio.svg linkedin.svg practice.svg
+      - run: node design.mjs && git diff --exit-code -- '*.svg'
