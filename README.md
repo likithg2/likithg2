@@ -77,7 +77,3 @@ The React app uses USDA FoodData Central. Two image analysis workflows use Gemin
 [Try NutriVision AI](https://nutrivision-ai-app.vercel.app/) · [Source code](https://github.com/likithg2/NutriVisionAI)
 
 </details>
-
-<br>
-
-<img width="100%" src="./activity.svg" alt="A mint snake collects glowing dots at the positions of my active GitHub days. GitHub’s full calendar appears below.">
