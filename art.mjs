@@ -78,4 +78,4 @@ ${[['AgriShield','95.94% accuracy'],['NutriVision AI','29 indicators'],['PiConne
   '<text class="focus '+['first','second','third'][i]+'" x="117" y="298" font-size="22" fill="#fff5e8">'+name+'<tspan x="320" fill="#c3b4f6">→</tspan><tspan x="357" fill="#94edd8">'+result+'</tspan></text>').join('')}
 <rect class="progress" x="68" y="325" width="516" height="3" rx="1.5" fill="#ffb68c"/>
 </g></g></svg>`;
-writeFileSync('skyline.svg',svg);
+writeFileSync('bengaluru.svg',svg);

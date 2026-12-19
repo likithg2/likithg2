@@ -1,4 +1,4 @@
-<img width="100%" src="./skyline.svg" alt="Likith G · Bengaluru · Java, AI and machine learning, full-stack development">
+<img width="100%" src="./bengaluru.svg" alt="Likith G · Bengaluru · Java, AI and machine learning, full-stack development">
 
 <p align="center">
   <a href="https://likithg-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
