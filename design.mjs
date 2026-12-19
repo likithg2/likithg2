@@ -1,4 +1,5 @@
 import {writeFileSync} from 'node:fs';
+import {renderWork} from './work-art.mjs';
 
 const themes={
   light:{paper:'#f2f4ee',mist:'#dce8e5',ink:'#314745',muted:'#4b6866',line:'#588e88',blue:'#657d9a'},
@@ -45,5 +46,6 @@ ${Array.from({length:39},(_,i)=>'<g class="thread" style="animation-delay:-'+(i*
 for(const [theme,colors] of Object.entries(themes)) {
   for(const phone of [false,true]) {
     writeFileSync('header-'+theme+(phone?'-mobile':'')+'.svg',banner(colors,phone));
+    renderWork(colors,theme+(phone?'-mobile':''),phone);
   }
 }

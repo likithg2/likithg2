@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="138" viewBox="0 0 640 138" role="img">
+<title>PiConnect · Kotlin · SSH · SFTP</title>
+<style>
+@keyframes accent{0%,24%,100%{opacity:.18}12%{opacity:.68}}
+@keyframes travel{0%,15%{stroke-dashoffset:16;opacity:0}27%,57%{opacity:.85}72%,100%{stroke-dashoffset:-98;opacity:0}}
+@keyframes signal{0%,15%,80%,100%{opacity:.42}40%{opacity:1}}
+.accent{animation:accent 22s ease-in-out infinite;opacity:.18}
+.trace{stroke-dasharray:16 110;animation:travel 12s ease-in-out infinite}
+.signal{animation:signal 9s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.trace,.accent,.signal{animation:none}.trace{display:none}}
+</style>
+<rect width="640" height="138" rx="16" fill="#f2f4ee"/>
+<g font-family="Arial,sans-serif" fill="#314745">
+ <g transform="translate(24 27)" stroke="#4b6866" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"><rect x="9" y="17" width="32" height="52" rx="6"/><path d="M21 61h8"/>
+ <circle cx="26" cy="40" r="3" fill="#4b6866"/>
+ <path class="signal" style="animation-delay:-8s" d="M50 32 q7 10 0 20"/><path class="signal" style="animation-delay:-7.3s" d="M59 25 q12 17 0 34"/><path class="signal" style="animation-delay:-6.6s" d="M68 18 q17 24 0 48"/></g>
+ <text x="125" y="61" font-family="Georgia,serif" font-size="39">PiConnect</text>
+ <text x="125" y="102" text-anchor="start" fill="#4b6866" font-size="25">Kotlin · SSH · SFTP</text>
+ <path transform="translate(567 52)" d="M5 29L29 5M6 5H29V28" stroke="#4b6866" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
