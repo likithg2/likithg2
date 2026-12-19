@@ -70,7 +70,7 @@ const header=(title,sub)=>text(38,52,title,31,'#fff7ee','font-weight="700"')+
  '<path d="M38 76H1160" stroke="#404669"/><rect class="trace" x="0" y="75" width="150" height="2" fill="url(#ray)"/>';
 const lanes=rows.map(([title,color,skills],r)=>{
  const cells=skills.map(([label,icon],i)=>{
- const delay=-(10-2*i-r*.42);
+ const delay=2*i+r*.42-10;
  return `<g transform="translate(${202+i*193} 0)">
  <rect x="0" y="0" width="181" height="105" rx="15" fill="#ffffff" opacity=".028"/>
  <rect class="focus" style="animation-delay:${delay}s" width="181" height="105" rx="15" fill="${color}"/>
@@ -93,6 +93,21 @@ ${text(0,224,title,25,'#fff9f3','font-weight="bold"')}
 ${text(0,260,body,21,'#cbcee8')}</g>`).join('');
 render('journey',1200,300,'Education, internship and NCC training',header('My journey','BENGALURU · INDIA')+
  '<path d="M53 167H1155" stroke="#454d71" stroke-width="3"/><path d="M53 167H1155" class="wire" stroke="#a5f0df" stroke-width="3"/>'+line);
+const mobileSkills=rows.map(([heading,color,tools],r)=>{
+ const cells=tools.map(([label,icon],i)=>`<g transform="translate(0 ${42+i*64})">
+ <rect width="264" height="58" rx="11" fill="currentColor" opacity=".045"/>
+ <rect class="focus" style="animation-delay:${2*i+r*.42-10}s" width="264" height="58" rx="11" fill="currentColor"/>
+ <g transform="translate(16 10) scale(.9)"><g class="follow" style="animation-delay:-${i*.4}s">${icon}</g></g>
+ ${text(70,38,label,25)}</g>`).join('');
+ return `<g transform="translate(${26+r%2*283} ${92+Math.floor(r/2)*377})" color="${color}">${text(2,25,heading,26,color,'font-weight="bold"')}${cells}</g>`;
+}).join('');
+render('skills-phone',600,852,'Technology toolkit',text(28,54,'My toolkit',35,'#fff5ee','font-weight="bold"')+mobileSkills);
+const mobileSteps=steps.map(([color,date,title,body],i)=>`<g transform="translate(48 ${114+133*i})" color="${color}">
+ ${dot(0,2,9)}<circle r="12" cy="2" fill="none" stroke="${color}" class="spread" style="animation-delay:-${i}s"/>
+ ${text(38,10,date,21,color,'font-family="monospace"')}
+ ${text(38,49,title,29,'#fff5ee','font-weight="bold"')}${text(38,82,body,24,'#cbcee8')}</g>`).join('');
+render('journey-phone',600,507,'My journey',text(30,55,'My journey',35,'#fff5ee','font-weight="bold"')+
+ '<path d="M48 115V382" stroke="#584e8a" stroke-width="3"/><path d="M48 115V382" stroke="#b9f6ee" stroke-width="4" class="wire"/>'+mobileSteps);
 for(const [id,label,color,icon] of [
  ['portfolio','Portfolio',peach,path('M3 12H37V36H3ZM13 12V5H27V12M3 21H37M18 21V25H22V21')],
  ['linkedin','LinkedIn',sky,symbol('in')],

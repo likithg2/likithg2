@@ -8,7 +8,10 @@
 
 **Hey, I’m Likith.** I build tools that help people control a Raspberry Pi, spot spoiled produce and make better use of what’s in the fridge.
 
-<img width="100%" src="./journey.svg" alt="B.E. Computer Science at Bangalore Institute of Technology, 2023–2027. Android Developer Intern at InnovationHub Technologies, September–November 2025. NCC B and C certificates.">
+<picture>
+  <source media="(max-width: 700px)" srcset="./journey-phone.svg">
+  <img width="100%" src="./journey.svg" alt="B.E. Computer Science at Bangalore Institute of Technology, 2023–2027. Android Developer Intern at InnovationHub Technologies, September–November 2025. NCC B and C certificates.">
+</picture>
 
 <details>
 <summary><strong>My internship and life beyond code</strong></summary>
@@ -21,7 +24,10 @@ Outside engineering, I completed three years of National Cadet Corps training, e
 
 <br>
 
-<img width="100%" src="./skills.svg" alt="Languages, web frameworks, databases, machine learning libraries and development tools">
+<picture>
+  <source media="(max-width: 700px)" srcset="./skills-phone.svg">
+  <img width="100%" src="./skills.svg" alt="Languages, web frameworks, databases, machine learning libraries and development tools">
+</picture>
 
 <details>
 <summary><strong>Browse my toolkit as text</strong></summary>
