@@ -31,8 +31,8 @@ jobs:
           git diff --exit-code skyline.svg
           mkdir site
           cp index.html app.js style.css skyline.svg activity.svg site/
-          if curl -fsSL --retry 2 https://github.com/users/likithg2/contributions -o "$RUNNER_TEMP/activity.html"; then
-            node activity.mjs "$RUNNER_TEMP/activity.html" site/activity.svg || echo "::warning::Keeping last committed snapshot"
+          if curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 https://github.com/users/likithg2/contributions -o "$RUNNER_TEMP/activity.html"; then
+            node activity.mjs < "$RUNNER_TEMP/activity.html" || echo "::warning::Keeping last committed snapshot"
           fi
       - uses: actions/upload-pages-artifact@v4
         with:
