@@ -1,0 +1,40 @@
+name: Publish
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 03 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node --test
+      - name: Build profile artwork and refresh activity
+        run: |
+          node --check app.js
+          node art.mjs
+          git diff --exit-code skyline.svg
+          mkdir site
+          cp index.html app.js style.css skyline.svg activity.svg site/
+          if curl -fsSL --retry 2 https://github.com/users/likithg2/contributions -o "$RUNNER_TEMP/activity.html"; then
+            node activity.mjs "$RUNNER_TEMP/activity.html" site/activity.svg || echo "::warning::Keeping last committed snapshot"
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
