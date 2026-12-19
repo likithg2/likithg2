@@ -1,0 +1,44 @@
+name: GitHub profile
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 03 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: node --test
+      - run: node art.mjs && git diff --exit-code skyline.svg
+  refresh:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: |
+          mkdir site
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 https://github.com/users/likithg2/contributions -o "$RUNNER_TEMP/activity.html"
+          node activity.mjs < "$RUNNER_TEMP/activity.html"
+          cp site/activity.svg activity.svg
+          node --test
+      - name: Refresh only the contribution graphic
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! git diff --quiet -- activity.svg; then
+            gh api --method PUT repos/likithg2/likithg2/contents/activity.svg \
+              -f message="Refresh contribution calendar" \
+              -f sha="$(git rev-parse HEAD:activity.svg)" \
+              -f content="$(base64 -w0 activity.svg)" --silent
+          fi
