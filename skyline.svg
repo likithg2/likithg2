@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 366" width="1200" height="366" role="img" aria-labelledby="title">
-<title id="title">Likith G · Bengaluru · Full-stack web, Android and machine learning</title>
+<title id="title">Likith G · Bengaluru · Java, AI and full-stack development</title>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1236"/><stop offset=".38" stop-color="#302966"/><stop offset=".64" stop-color="#a25491"/><stop offset=".82" stop-color="#ffac78"/><stop offset="1" stop-color="#fab68d"/></linearGradient>
 <linearGradient id="shade"><stop stop-color="#0a122e"/><stop offset=".36" stop-color="#0d1533" stop-opacity=".91"/><stop offset=".7" stop-color="#191741" stop-opacity="0"/></linearGradient>
@@ -9,18 +9,16 @@
 @keyframes rail {from{transform:translateX(-470px)}to{transform:translateX(1250px)}}
 @keyframes shine {50%{opacity:.22}}
 @keyframes meteor {0%,70%{opacity:0;transform:translate(0,0)}74%{opacity:1}87%,100%{opacity:0;transform:translate(-290px,110px)}}
-@keyframes type {0%,76%{width:340px}88%,90%{width:0}100%{width:340px}}
-@keyframes cursor {0%,76%{transform:translateX(340px)}88%,90%{transform:translateX(0)}100%{transform:translateX(340px)}}
-@keyframes cycle {0%,28%{opacity:1}29%,99%{opacity:0}100%{opacity:1}}
+@keyframes cycle {0%,27%{opacity:1;transform:translateY(0)}32%{opacity:0;transform:translateY(-22px)}33%,94%{opacity:0;transform:translateY(22px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes countdown {from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes shimmer {50%{opacity:.45;transform:translateX(12px)}}
-.focus{animation:cycle 18s linear infinite}.android{animation-delay:-12s;opacity:0}.ml{animation-delay:-6s;opacity:0}
+.focus{animation:cycle 15s ease infinite}.second{animation-delay:-10s;opacity:0}.third{animation-delay:-5s;opacity:0}
+.progress{transform-origin:68px 326px;animation:countdown 5s linear infinite}
 .ripples{animation:shimmer 5s ease-in-out infinite alternate}
 .train{animation:rail 24s linear infinite;animation-delay:-16s}
 .spark{animation:shine 3s ease-in-out infinite}.meteor{animation:meteor 8s ease infinite}
-.words{animation:type 6s steps(20) infinite}.caret{animation:cursor 6s steps(20) infinite}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.train{transform:translateX(710px)}.caret,.meteor{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.train{transform:translateX(710px)}.meteor{display:none}}
 </style>
-<clipPath id="type"><rect class="words" x="64" y="194" height="52" width="490"/></clipPath>
 </defs>
 <g clip-path="url(#round)">
 <rect width="1200" height="366" fill="url(#sky)"/>
@@ -44,12 +42,19 @@
 <rect x="0" y="297" width="9" height="70" fill="#10162e"/><rect x="115" y="297" width="9" height="70" fill="#10162e"/><rect x="230" y="297" width="9" height="70" fill="#10162e"/><rect x="345" y="297" width="9" height="70" fill="#10162e"/><rect x="460" y="297" width="9" height="70" fill="#10162e"/><rect x="575" y="297" width="9" height="70" fill="#10162e"/><rect x="690" y="297" width="9" height="70" fill="#10162e"/><rect x="805" y="297" width="9" height="70" fill="#10162e"/><rect x="920" y="297" width="9" height="70" fill="#10162e"/><rect x="1035" y="297" width="9" height="70" fill="#10162e"/><rect x="1150" y="297" width="9" height="70" fill="#10162e"/><rect x="1265" y="297" width="9" height="70" fill="#10162e"/>
 <g class="train"><g transform="translate(0 262)"><rect width="108" height="25" rx="5" fill="#252443" stroke="#ab93a3"/><rect x="0" y="18" width="108" height="3" fill="#e47965"/><rect x="6" y="5" width="8" height="9" fill="#ffcb86"/><rect x="18" y="5" width="8" height="9" fill="#ffcb86"/><rect x="30" y="5" width="8" height="9" fill="#ffcb86"/><rect x="42" y="5" width="8" height="9" fill="#ffcb86"/><rect x="54" y="5" width="8" height="9" fill="#ffcb86"/><rect x="66" y="5" width="8" height="9" fill="#ffcb86"/><rect x="78" y="5" width="8" height="9" fill="#ffcb86"/><rect x="90" y="5" width="8" height="9" fill="#ffcb86"/></g><g transform="translate(110 262)"><rect width="108" height="25" rx="5" fill="#252443" stroke="#ab93a3"/><rect x="0" y="18" width="108" height="3" fill="#e47965"/><rect x="6" y="5" width="8" height="9" fill="#ffcb86"/><rect x="18" y="5" width="8" height="9" fill="#ffcb86"/><rect x="30" y="5" width="8" height="9" fill="#ffcb86"/><rect x="42" y="5" width="8" height="9" fill="#ffcb86"/><rect x="54" y="5" width="8" height="9" fill="#ffcb86"/><rect x="66" y="5" width="8" height="9" fill="#ffcb86"/><rect x="78" y="5" width="8" height="9" fill="#ffcb86"/><rect x="90" y="5" width="8" height="9" fill="#ffcb86"/></g><g transform="translate(220 262)"><rect width="108" height="25" rx="5" fill="#252443" stroke="#ab93a3"/><rect x="0" y="18" width="108" height="3" fill="#e47965"/><rect x="6" y="5" width="8" height="9" fill="#ffcb86"/><rect x="18" y="5" width="8" height="9" fill="#ffcb86"/><rect x="30" y="5" width="8" height="9" fill="#ffcb86"/><rect x="42" y="5" width="8" height="9" fill="#ffcb86"/><rect x="54" y="5" width="8" height="9" fill="#ffcb86"/><rect x="66" y="5" width="8" height="9" fill="#ffcb86"/><rect x="78" y="5" width="8" height="9" fill="#ffcb86"/><rect x="90" y="5" width="8" height="9" fill="#ffcb86"/></g><g transform="translate(330 262)"><rect width="108" height="25" rx="5" fill="#252443" stroke="#ab93a3"/><rect x="0" y="18" width="108" height="3" fill="#e47965"/><rect x="6" y="5" width="8" height="9" fill="#ffcb86"/><rect x="18" y="5" width="8" height="9" fill="#ffcb86"/><rect x="30" y="5" width="8" height="9" fill="#ffcb86"/><rect x="42" y="5" width="8" height="9" fill="#ffcb86"/><rect x="54" y="5" width="8" height="9" fill="#ffcb86"/><rect x="66" y="5" width="8" height="9" fill="#ffcb86"/><rect x="78" y="5" width="8" height="9" fill="#ffcb86"/><rect x="90" y="5" width="8" height="9" fill="#ffcb86"/></g><circle cx="438" cy="279" r="3" fill="#fff0cf"/></g>
 <rect width="1200" height="366" fill="url(#shade)"/>
-<g font-family="monospace" font-size="20" fill="#ffc99c"><text x="65" y="80" letter-spacing="4">BENGALURU  /  INDIA</text>
-<text x="60" y="181" font-family="Arial,sans-serif" font-weight="700" font-size="95" letter-spacing="-4" fill="#fff8ed">Likith G</text>
-<g clip-path="url(#type)" fill="#dbddff" font-size="28">
-<text x="66" y="227" class="focus">Full-stack developer</text>
-<text x="66" y="227" class="focus android">Android development</text>
-<text x="66" y="227" class="focus ml">Machine learning</text>
+<g font-family="monospace" font-size="19" fill="#ffc99c">
+<circle cx="73" cy="54" r="6" fill="#89f2d4" class="spark"/>
+<text x="96" y="61" letter-spacing="4">BENGALURU / INDIA</text>
+<text x="59" y="160" font-family="Arial,sans-serif" font-weight="700" font-size="104" letter-spacing="-5" fill="#fff8ed">Likith G<tspan fill="#ffae88">.</tspan></text>
+<g font-family="Arial,sans-serif" font-size="32" font-weight="700">
+<text x="66" y="213" fill="#a2f1dd">Java</text>
+<text x="164" y="213" fill="#817ab4">/</text>
+<text x="204" y="213" fill="#d7c4ff">AI &amp; ML</text>
+<text x="354" y="213" fill="#817ab4">/</text>
+<text x="394" y="213" fill="#ffcf9f">Full Stack</text>
 </g>
-<rect class="caret" x="65" y="201" width="3" height="31" fill="#ffc99c"/>
-<text x="66" y="310" font-size="19" letter-spacing="2" fill="#caccf5">B.E. COMPUTER SCIENCE · 2027</text></g></g></svg>
+<rect x="64" y="254" width="525" height="74" rx="12" fill="#0a112b" stroke="#57547f"/>
+<text x="84" y="299" font-size="26" fill="#87efd9">❯</text>
+<text class="focus first" x="117" y="298" font-size="22" fill="#fff5e8">AgriShield<tspan x="320" fill="#c3b4f6">→</tspan><tspan x="357" fill="#94edd8">95.94% accuracy</tspan></text><text class="focus second" x="117" y="298" font-size="22" fill="#fff5e8">NutriVision AI<tspan x="320" fill="#c3b4f6">→</tspan><tspan x="357" fill="#94edd8">29 indicators</tspan></text><text class="focus third" x="117" y="298" font-size="22" fill="#fff5e8">PiConnect<tspan x="320" fill="#c3b4f6">→</tspan><tspan x="357" fill="#94edd8">16 file formats</tspan></text>
+<rect class="progress" x="68" y="325" width="516" height="3" rx="1.5" fill="#ffb68c"/>
+</g></g></svg>

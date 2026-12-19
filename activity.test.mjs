@@ -1,6 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+test('banner features Java, AI and full stack with all three project highlights',()=>{
+  const banner=readFileSync('skyline.svg','utf8');
+  assert.doesNotMatch(banner,/android/i);
+  for(const item of ['Java','AI &amp; ML','Full Stack','AgriShield','NutriVision AI','PiConnect'])
+    assert.ok(banner.includes(item));
+});
 test('profile works entirely on GitHub',()=>{
   const profile=readFileSync('README.md','utf8');
   assert.doesNotMatch(profile,/github\.io|project line|pick a project/i);

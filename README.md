@@ -1,4 +1,4 @@
-<img width="100%" src="./skyline.svg" alt="Likith G · Computer science student in Bengaluru working on full-stack web apps, Android and machine learning">
+<img width="100%" src="./skyline.svg" alt="Likith G · Bengaluru · Java, AI and machine learning, full-stack development">
 
 <p align="center">
   <a href="https://likithg-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
