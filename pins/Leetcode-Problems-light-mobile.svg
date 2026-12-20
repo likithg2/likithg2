@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="110" viewBox="0 0 226 110">
+<title>Leetcode-Problems · Open repository</title>
+<style>
+@keyframes sort{from{transform:scaleY(.32)}to{transform:scaleY(1)}}
+@keyframes scan{from{transform:translateX(2px)}to{transform:translateX(130px)}}
+@keyframes dial{to{transform:rotate(360deg)}}
+@keyframes wave{from{transform:translateY(-9px)}to{transform:translateY(8px)}}
+@keyframes line{to{stroke-dashoffset:-100}}
+@keyframes tile{0%,70%,100%{opacity:.25}30%{opacity:1;transform:translateY(-3px)}}
+.sort{animation:sort 1.7s ease-in-out infinite alternate}
+.scan{animation:scan 2.4s ease-in-out infinite alternate}
+.dial{animation:dial 6s linear infinite}
+.wave{animation:wave 2s ease-in-out infinite alternate}
+.line{stroke-dasharray:9 16;animation:line 4s linear infinite}
+.tile{animation:tile 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none}}
+</style>
+<defs><linearGradient id="bg"><stop stop-color="#f2f4ee"/><stop offset="1" stop-color="#dce8e5"/></linearGradient></defs>
+<rect width="226" height="110" rx="12" fill="url(#bg)"/>
+<g transform="translate(60 102) scale(.78)"><rect class="sort" x="0" y="-22" height="22" width="9" rx="3" fill="#657d9a" style="animation-delay:-0s"/><rect class="sort" x="14" y="-26" height="26" width="9" rx="3" fill="#588e88" style="animation-delay:-0.24s"/><rect class="sort" x="28" y="-30" height="30" width="9" rx="3" fill="#588e88" style="animation-delay:-0.48s"/><rect class="sort" x="42" y="-34" height="34" width="9" rx="3" fill="#657d9a" style="animation-delay:-0.72s"/><rect class="sort" x="56" y="-38" height="38" width="9" rx="3" fill="#588e88" style="animation-delay:-0.96s"/><rect class="sort" x="70" y="-42" height="42" width="9" rx="3" fill="#588e88" style="animation-delay:-1.2s"/><rect class="sort" x="84" y="-46" height="46" width="9" rx="3" fill="#657d9a" style="animation-delay:-1.44s"/><rect class="sort" x="98" y="-50" height="50" width="9" rx="3" fill="#588e88" style="animation-delay:-1.68s"/><rect class="sort" x="112" y="-54" height="54" width="9" rx="3" fill="#588e88" style="animation-delay:-1.92s"/><rect class="sort" x="126" y="-58" height="58" width="9" rx="3" fill="#657d9a" style="animation-delay:-2.16s"/></g>
+<text x="16" y="28" fill="#314745" font-family="Arial,sans-serif" font-weight="600" font-size="18.0">Leetcode-Problems</text>
+<path transform="translate(194 15)" d="M0 14L14 0M1 0H14V13" stroke="#4b6866" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+</svg>

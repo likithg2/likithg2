@@ -13,14 +13,14 @@ test('preserve public activity and reject missing or incomplete data',()=>{
   assert.throws(()=>parsePublic('',rows.join('')));
   const svg=summary(data,themes.dark,true);
   assert.match(svg,/prefers-reduced-motion/);
-  assert.match(svg,/Sample/);
+  assert.deepEqual(data.pins,['Sample']);
   assert.doesNotMatch(svg,/<script|href=|foreignObject/i);
 });
-test('summary keeps pins and totals without a snake trail',()=>{
+test('summary keeps totals without a snake trail',()=>{
   for(const phone of [true,false]){
     const svg=summary({pins:['Example'],days:[{date:'2026-12-20',count:121}]},themes.dark,phone);
     assert.match(svg,/121 contributions/);
-    assert.match(svg,/rotatePin/);
+    assert.doesNotMatch(svg,/rotatePin/);
     assert.doesNotMatch(svg,/class="(segment|food)"|@keyframes follow/);
   }
 });
