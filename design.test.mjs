@@ -14,7 +14,7 @@ test('responsive skill and project graphics',()=>{
 });
 for(const mode of ['light','dark','light-mobile','dark-mobile']) {
   test(mode+' uses a self-contained header and respects reduced motion',()=>{
-    const name='header-'+mode+'.svg';
+    const name='rail-'+mode+'.svg';
     assert.ok(profile.includes('./'+name));
     const art=readFileSync(name,'utf8');
     assert.match(art,/prefers-reduced-motion:reduce/);

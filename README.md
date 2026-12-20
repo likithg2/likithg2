@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./header-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="./header-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-  <img width="100%" src="./header-light.svg" alt="Likith G · Bengaluru, India · Java, full stack and applied machine learning">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./rail-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./rail-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./rail-dark.svg">
+  <img width="100%" src="./rail-light.svg" alt="Likith G · Bengaluru, India · Java, full stack and applied machine learning">
 </picture>
 
 I’m a computer science student at **Bangalore Institute of Technology**, graduating in 2027. I build software for connected devices and use computer vision to study food quality and nutrition.

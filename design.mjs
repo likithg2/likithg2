@@ -62,7 +62,7 @@ ${rail(c,w,h)}</g></svg>\n`;
 
 for(const [theme,colors] of Object.entries(themes)) {
   for(const phone of [false,true]) {
-    writeFileSync('header-'+theme+(phone?'-mobile':'')+'.svg',banner(colors,phone));
+    writeFileSync('rail-'+theme+(phone?'-mobile':'')+'.svg',banner(colors,phone));
     renderWork(colors,theme+(phone?'-mobile':''),phone);
   }
 }
