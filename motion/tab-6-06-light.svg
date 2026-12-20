@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="62" viewBox="0 0 190 62">
+<title>Open repository 06</title>
+<style>
+@keyframes selected{0%,16.666666666666668%,100%{opacity:0}1.666666666666667%,15.000000000000002%{opacity:1}}
+.selected{opacity:0;animation:selected 30s ease -6s infinite}
+@media(prefers-reduced-motion:reduce){.selected{animation:none}}
+</style>
+<rect width="190" height="62" fill="#f2f4ee"/>
+<path stroke="#588e88" opacity=".27" d="M0 0H190M0 14V48"/>
+<g font-family="monospace" font-weight="600" font-size="24" text-anchor="middle">
+<text x="95" y="40" fill="#4b6866">06</text>
+<g class="selected">
+<rect x="4" y="4" rx="10" width="182" height="54" fill="#4b6866"/>
+<text x="95" y="40" fill="#f2f4ee">06</text>
+</g></g></svg>
