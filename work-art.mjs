@@ -1,40 +1,22 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 const logos=JSON.parse(readFileSync(new URL('marks.json',import.meta.url),'utf8'));
 const skills=[
- ["C","C"],
- ["Python","Python"],
  ["Java","Openjdk"],
+ ["Python","Python"],
  ["JavaScript","JS"],
+ ["Kotlin","Kotlin"],
+ ["C","C"],
  ["SQL","database"],
- ["HTML","Html5"],
- ["CSS","Css"],
- ["React.js","React"],
+ ["React","React"],
  ["Node.js","Nodedotjs"],
- ["Express.js","Express"],
- ["EJS","Ejs"],
- ["Tailwind CSS","Tailwindcss"],
- ["Bootstrap","Bootstrap"],
+ ["FastAPI","Fastapi"],
+ ["TensorFlow","Tensorflow"],
  ["MySQL","Mysql"],
- ["MongoDB","Mongodb"],
- ["Git","Git"],
- ["GitHub","Github"],
- ["Postman","Postman"],
- ["Android Studio","Androidstudio"],
- ["Ubuntu/Linux CLI","Ubuntu"],
- ["Hoppscotch","Hoppscotch"],
- ["REST APIs","api"],
- ["SSH","Gnubash"],
- ["SFTP","folder"],
- ["Google Antigravity","peak"],
- ["OpenAI Codex","Openai"],
- ["Vercel","Vercel"]
+ ["MongoDB","Mongodb"]
 ];
 const custom={
  JS:'<rect x="1" y="1" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><text x="12" y="17" text-anchor="middle" font-size="12" font-weight="bold">JS</text>',
  database:'<path d="M3 5C3 1 21 1 21 5V19C21 23 3 23 3 19ZM3 5C3 9 21 9 21 5M3 12C3 16 21 16 21 12" stroke="currentColor" fill="none" stroke-width="1.8"/>',
- api:'<path fill="none" stroke="currentColor" stroke-width="2" d="M8 5L1 12L8 19M16 5L23 12L16 19M14 3L10 21"/>',
- folder:'<path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 5H9L12 8H22V21H2ZM12 18V11M8 15L12 11L16 15"/>',
- peak:'<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.7" d="M2 19C8 19 8 5 12 5S16 19 22 19"/>'
 };
 function svg(c,width,height,title,body) {
  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">
@@ -62,7 +44,7 @@ function svg(c,width,height,title,body) {
 }
 
 function grid(c,mobile) {
- const cols=mobile?2:3, width=mobile?640:1200;
+ const cols=mobile?2:4, width=mobile?640:1200;
  const height=mobile?93:91;
  const cells=skills.map(([label,id],i)=>{
    const x=(i%cols)*width/cols+32;
@@ -119,6 +101,6 @@ function project(c,mobile,[id,title,tech]) {
  <path transform="translate(${width-73} ${h/2-17})" d="M5 29L29 5M6 5H29V28" stroke="${c.muted}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
 }
 export function renderWork(c,suffix,mobile) {
- writeFileSync('motion/toolkit-'+suffix+'.svg',grid(c,mobile));
+ writeFileSync('motion/core-'+suffix+'.svg',grid(c,mobile));
  for(const item of projects) writeFileSync('motion/'+item[0]+'-'+suffix+'.svg',project(c,mobile,item));
 }

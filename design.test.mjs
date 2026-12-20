@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const profile=readFileSync('README.md','utf8');
 test('responsive skill and project graphics',()=>{
-  for(const key of ['connect','harvest','nutrition','toolkit']){
+  for(const key of ['connect','harvest','nutrition','core']){
     assert.ok(profile.includes('./motion/'+key+'-light.svg'));
     assert.ok(profile.includes('./motion/'+key+'-dark-mobile.svg'));
   }
