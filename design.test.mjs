@@ -25,3 +25,8 @@ for(const mode of ['light','dark','light-mobile','dark-mobile']) {
     assert.doesNotMatch(art,/Android|<script|<foreignObject|href=/i);
   });
 }
+
+test('training details stay outside the pin controls',()=>{
+  assert.ok(profile.indexOf('</details>')<profile.indexOf('<!-- pins -->'));
+  assert.doesNotMatch(profile.split('<!-- pins -->')[1],/<details>/);
+});
