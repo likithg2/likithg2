@@ -69,10 +69,10 @@ Track up to 29 nutritional indicators and spot pantry items nearing expiry. [Try
 <br>
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light.svg" alt="Rotating pinned repositories and public contribution totals over the last 30 days">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark-mobile.svg?pins=Leetcode-Problems,AgriShield,NutriVisionAI,Portfolio,PiConnect,Smartshelf-AI">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light-mobile.svg?pins=Leetcode-Problems,AgriShield,NutriVisionAI,Portfolio,PiConnect,Smartshelf-AI">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark.svg?pins=Leetcode-Problems,AgriShield,NutriVisionAI,Portfolio,PiConnect,Smartshelf-AI">
+  <img width="100%" src="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light.svg?pins=Leetcode-Problems,AgriShield,NutriVisionAI,Portfolio,PiConnect,Smartshelf-AI" alt="Rotating pinned repositories and public contribution totals over the last 30 days">
 </picture>
 
 <!-- pins -->

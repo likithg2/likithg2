@@ -70,7 +70,8 @@ if(process.argv.includes('--render')){
   const start='<!-- pins -->',end='<!-- /pins -->';
   if(!md.includes(start)||md.indexOf(end)<md.indexOf(start)) throw Error('Missing pin markers');
   const updated=md.slice(0,md.indexOf(start)+start.length)+'\n\n'+controls(data.pins)+'\n\n'+md.slice(md.indexOf(end));
-  writeFileSync('README.md',updated);
+  const version=data.pins.join(',');
+  writeFileSync('README.md',updated.replaceAll(/(profile-data\/pulse-[a-z-]+\.svg)(?:\?pins=[\w.,-]+)?/g,'$1?pins='+version));
   console.log(data.pins,data.days.at(-1).date);
   mkdirSync('site/summary',{recursive:true});
   for(const [name,c] of Object.entries(themes)) for(const phone of [false,true])
