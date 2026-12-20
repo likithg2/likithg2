@@ -40,7 +40,7 @@ function banner(c,phone) {
   const left=phone?38:63;
   const wave=phone?'translate(249 32) scale(.45 .8)':'translate(0 0)';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img">
-<title>Likith G · Bengaluru, India · Java, full stack and applied ML</title>
+<title>Likith G · Java, Python and JavaScript</title>
 <defs>
 <linearGradient id="paper"><stop stop-color="${c.paper}"/><stop offset="1" stop-color="${c.mist}"/></linearGradient>
 <linearGradient id="lines" gradientUnits="userSpaceOnUse" x1="448" x2="1230">
@@ -65,16 +65,16 @@ function banner(c,phone) {
 ${Array.from({length:39},(_,i)=>'<g class="thread" style="animation-delay:-'+(i*.17).toFixed(2)+'s">'+ribbon(i)+(i%13===6?ribbon(i).replace('<path ', '<path class="stream" pathLength="100" stroke-width="5" style="animation-delay:-'+i/6+'s" '):'')+'</g>').join('\n')}
 </g>
 <g transform="translate(${left} 0)">
-<text y="65" font-size="${phone?23:19}" fill="${c.muted}" font-family="monospace" letter-spacing="3">BENGALURU, INDIA</text>
+<text y="65" font-size="${phone?23:19}" fill="${c.muted}" font-family="monospace" letter-spacing="3">@LIKITHG2</text>
 <text x="-4" y="178" fill="${c.ink}" font-size="${phone?94:106}" font-family="Georgia,serif" letter-spacing="-4">Likith G</text>
-<text y="241" font-size="${phone?27:26}" font-family="Arial,sans-serif" fill="${c.muted}">Java   /  Full stack   /  Applied ML</text>
+<text y="241" font-size="${phone?27:26}" font-family="Arial,sans-serif" fill="${c.muted}">Java   /  Python   /  JavaScript</text>
 </g>
 ${city(c,h)}${rail(c,w,h)}</g></svg>\n`;
 }
 
 for(const [theme,colors] of Object.entries(themes)) {
   for(const phone of [false,true]) {
-    writeFileSync('motion/rail-'+theme+(phone?'-mobile':'')+'.svg',banner(colors,phone));
+    writeFileSync('motion/banner-'+theme+(phone?'-mobile':'')+'.svg',banner(colors,phone));
     renderWork(colors,theme+(phone?'-mobile':''),phone);
   }
 }

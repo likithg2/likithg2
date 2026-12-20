@@ -1,15 +1,40 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 const logos=JSON.parse(readFileSync(new URL('marks.json',import.meta.url),'utf8'));
 const skills=[
- ['Java','Openjdk'],['Python','Python'],['JavaScript','JS'],['Kotlin','Kotlin'],
- ['React','React'],['Node.js','Nodedotjs'],['FastAPI','Fastapi'],['Express','Express'],
- ['SQL','database'],['MySQL','Mysql'],['MongoDB','Mongodb'],['Android Studio','Androidstudio'],
- ['TensorFlow','Tensorflow'],['Keras','Keras'],['XGBoost','tree'],['C','C']
+ ["C","C"],
+ ["Python","Python"],
+ ["Java","Openjdk"],
+ ["JavaScript","JS"],
+ ["SQL","database"],
+ ["HTML","Html5"],
+ ["CSS","Css"],
+ ["React.js","React"],
+ ["Node.js","Nodedotjs"],
+ ["Express.js","Express"],
+ ["EJS","Ejs"],
+ ["Tailwind CSS","Tailwindcss"],
+ ["Bootstrap","Bootstrap"],
+ ["MySQL","Mysql"],
+ ["MongoDB","Mongodb"],
+ ["Git","Git"],
+ ["GitHub","Github"],
+ ["Postman","Postman"],
+ ["Android Studio","Androidstudio"],
+ ["Ubuntu/Linux CLI","Ubuntu"],
+ ["Hoppscotch","Hoppscotch"],
+ ["REST APIs","api"],
+ ["SSH","Gnubash"],
+ ["SFTP","folder"],
+ ["Google Antigravity","peak"],
+ ["OpenAI Codex","Openai"],
+ ["Vercel","Vercel"]
 ];
 const custom={
  JS:'<rect x="1" y="1" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><text x="12" y="17" text-anchor="middle" font-size="12" font-weight="bold">JS</text>',
  database:'<path d="M3 5C3 1 21 1 21 5V19C21 23 3 23 3 19ZM3 5C3 9 21 9 21 5M3 12C3 16 21 16 21 12" stroke="currentColor" fill="none" stroke-width="1.8"/>',
- tree:'<path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 4V10H4V19M12 10V19M12 10H20V19"/><circle cx="12" cy="4" r="3"/><circle cx="4" cy="19" r="2.7"/><circle cx="12" cy="19" r="2.7"/><circle cx="20" cy="19" r="2.7"/>'
+ api:'<path fill="none" stroke="currentColor" stroke-width="2" d="M8 5L1 12L8 19M16 5L23 12L16 19M14 3L10 21"/>',
+ folder:'<path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 5H9L12 8H22V21H2ZM12 18V11M8 15L12 11L16 15"/>',
+ peak:'<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.7" d="M2 19C8 19 8 5 12 5S16 19 22 19"/>'
 };
 function svg(c,width,height,title,body) {
  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">
@@ -37,22 +62,22 @@ function svg(c,width,height,title,body) {
 }
 
 function grid(c,mobile) {
- const cols=mobile?2:4, width=mobile?640:1200;
+ const cols=mobile?2:3, width=mobile?640:1200;
  const height=mobile?93:91;
  const cells=skills.map(([label,id],i)=>{
    const x=(i%cols)*width/cols+32;
    const y=height*(Math.floor(i/cols)+.5)+10;
    const icon=custom[id] || '<path d="'+logos[id]+'"/>';
    return `<g transform="translate(${x} ${y})">
-   <g style="animation-delay:-${(7-i*7/16).toFixed(3)}s">
+   <g style="animation-delay:-${(7-i*7/skills.length).toFixed(3)}s">
    <circle class="accent" style="animation-delay:inherit" cx="21" r="31" fill="${c.line}" fill-opacity=".58"/>
    <circle class="orbit" style="animation-delay:inherit" cx="21" r="32" fill="none" stroke="${c.line}" stroke-width="3" stroke-linecap="round" pathLength="100"/></g>
    <g transform="translate(3 -18) scale(1.5)" color="${c.muted}" fill="${c.muted}">${icon}</g>
-   <text x="63" y="9" font-size="${mobile?27:25}">${label}</text></g>`;
+   <text x="63" y="9" font-size="${mobile?Math.min(27,395/label.length):25}">${label}</text></g>`;
  }).join('\n');
- const separators=Array.from({length:skills.length/cols-1},(_,i)=>
+ const separators=Array.from({length:Math.ceil(skills.length/cols)-1},(_,i)=>
   '<path stroke="'+c.line+'" opacity=".22" d="M30 '+(height*(i+1)+10)+'H'+(width-30)+'"/>').join('');
- return svg(c,width,height*(skills.length/cols)+20,'Technical skills · '+skills.map(s=>s[0]).join(', '),separators+cells);
+ return svg(c,width,height*(Math.ceil(skills.length/cols))+20,'Technical skills · '+skills.map(s=>s[0]).join(', '),separators+cells);
 }
 
 const projects=[
@@ -94,6 +119,6 @@ function project(c,mobile,[id,title,tech]) {
  <path transform="translate(${width-73} ${h/2-17})" d="M5 29L29 5M6 5H29V28" stroke="${c.muted}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
 }
 export function renderWork(c,suffix,mobile) {
- writeFileSync('motion/skills-'+suffix+'.svg',grid(c,mobile));
+ writeFileSync('motion/toolkit-'+suffix+'.svg',grid(c,mobile));
  for(const item of projects) writeFileSync('motion/'+item[0]+'-'+suffix+'.svg',project(c,mobile,item));
 }
