@@ -18,10 +18,19 @@ function svg(c,width,height,title,body) {
 @keyframes accent{0%,24%,100%{opacity:.18}12%{opacity:.68}}
 @keyframes travel{0%,15%{stroke-dashoffset:16;opacity:0}27%,57%{opacity:.85}72%,100%{stroke-dashoffset:-98;opacity:0}}
 @keyframes signal{0%,15%,80%,100%{opacity:.42}40%{opacity:1}}
-.accent{animation:accent 22s ease-in-out infinite;opacity:.18}
-.trace{stroke-dasharray:16 110;animation:travel 12s ease-in-out infinite}
-.signal{animation:signal 9s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.trace,.accent,.signal{animation:none}.trace{display:none}}
+.accent{animation:accent 7s ease-in-out infinite;opacity:.18}
+.trace{stroke-dasharray:20 110;animation:travel 4s ease-in-out infinite}
+.signal{animation:signal 2.8s ease-in-out infinite}
+@keyframes slide{to{stroke-dashoffset:-100}}
+.transfer{stroke-dasharray:7 18;animation:slide 5s linear infinite}
+.back{animation-direction:reverse}
+@keyframes scan{from{transform:translateX(-82px)}to{transform:translateX(82px)}}
+.scan{animation:scan 2.3s ease-in-out infinite alternate}
+@keyframes measure{from{transform:scaleY(.23)}to{transform:scaleY(1)}}
+.bar{animation:measure 1.8s ease-in-out infinite alternate}
+@keyframes orbit{0%{stroke-dashoffset:0;opacity:.13}30%,100%{stroke-dashoffset:-100;opacity:.13}14%{opacity:1}}
+.orbit{animation:orbit 7s ease-in-out infinite;stroke-dasharray:35 65}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.trace,.orbit{display:none}}
 </style>
 <rect width="${width}" height="${height}" rx="16" fill="${c.paper}"/>
 <g font-family="Arial,sans-serif" fill="${c.ink}">${body}</g></svg>\n`;
@@ -35,7 +44,9 @@ function grid(c,mobile) {
    const y=height*(Math.floor(i/cols)+.5)+10;
    const icon=custom[id] || '<path d="'+logos[id]+'"/>';
    return `<g transform="translate(${x} ${y})">
-   <circle class="accent" style="animation-delay:-${((16-i)*1.375).toFixed(3)}s" cx="21" r="31" fill="${c.line}" fill-opacity=".32"/>
+   <g style="animation-delay:-${(7-i*7/16).toFixed(3)}s">
+   <circle class="accent" style="animation-delay:inherit" cx="21" r="31" fill="${c.line}" fill-opacity=".58"/>
+   <circle class="orbit" style="animation-delay:inherit" cx="21" r="32" fill="none" stroke="${c.line}" stroke-width="3" stroke-linecap="round" pathLength="100"/></g>
    <g transform="translate(3 -18) scale(1.5)" color="${c.muted}" fill="${c.muted}">${icon}</g>
    <text x="63" y="9" font-size="${mobile?27:25}">${label}</text></g>`;
  }).join('\n');
@@ -57,16 +68,32 @@ function drawing(id,c){
  'M43 9A34 34 0 1 0 77 43H43ZM52 9V34H77Q72 15 52 9Z';
  return `<path d="${d}"/><path d="${d}" class="trace" stroke="${c.blue}" stroke-width="5" pathLength="100" style="animation-delay:${id==='harvest'?'-3s':'-9s'}"/>`;
 }
+function scene(id,c){
+ if(id==='connect') return `<g fill="none" stroke-linecap="round">
+ <path stroke="${c.line}" opacity=".35" stroke-width="2" d="M-96 -10H96M-96 10H96"/>
+ <path class="transfer" pathLength="100" stroke="${c.muted}" stroke-width="7" d="M-96 -10H96"/>
+ <path class="transfer back" pathLength="100" stroke="${c.blue}" stroke-width="7" d="M-96 10H96"/>
+ <path stroke="${c.line}" stroke-width="4" d="M-109 -20V20M109 -20V20"/></g>`;
+ if(id==='harvest') return `<g stroke="${c.line}" fill="none" stroke-width="3">
+ <path d="M-108 -12V-32H-86M86 -32H108V-12M108 12V32H86M-86 32H-108V12"/>
+ ${[-60,0,60].map(x=>'<path transform="translate('+x+' 0)" fill="'+c.mist+'" d="M-16 17Q-28 -16 19 -19Q22 23 -16 17L6 -6"/>').join('')}
+ <g class="scan"><rect x="-11" y="-29" width="22" height="58" fill="${c.line}" opacity=".25" stroke="none"/><path stroke="${c.muted}" stroke-width="5" d="M0 -31V31"/></g></g>`;
+ return `<g transform="translate(-105 29)">${Array.from({length:14},(_,i)=>{
+   const height=32+((i*17)%31);
+   return '<rect class="bar" x="'+i*15+'" y="-'+height+'" width="9" height="'+height+'" rx="4" fill="'+(i%3?c.line:c.blue)+'" style="animation-delay:-'+(i*.27).toFixed(2)+'s"/>';
+ }).join('')}</g>`;
+}
 function project(c,mobile,[id,title,tech]) {
  const width=mobile?640:1200,h=mobile?138:120;
  const x=mobile?125:144;
  return svg(c,width,h,title+' · '+tech,`
+ <g transform="translate(${mobile?492:600} ${mobile?48:60}) scale(${mobile?.55:1})">${scene(id,c)}</g>
  <g transform="translate(24 ${h/2-42})" stroke="${c.muted}" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">${drawing(id,c)}</g>
  <text x="${x}" y="${mobile?61:73}" font-family="Georgia,serif" font-size="${mobile?39:41}">${title}</text>
  <text x="${mobile?x:1083}" y="${mobile?102:69}" text-anchor="${mobile?'start':'end'}" fill="${c.muted}" font-size="${mobile?25:24}">${tech}</text>
  <path transform="translate(${width-73} ${h/2-17})" d="M5 29L29 5M6 5H29V28" stroke="${c.muted}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
 }
 export function renderWork(c,suffix,mobile) {
- writeFileSync('skills-'+suffix+'.svg',grid(c,mobile));
- for(const item of projects) writeFileSync(item[0]+'-'+suffix+'.svg',project(c,mobile,item));
+ writeFileSync('motion/skills-'+suffix+'.svg',grid(c,mobile));
+ for(const item of projects) writeFileSync('motion/'+item[0]+'-'+suffix+'.svg',project(c,mobile,item));
 }

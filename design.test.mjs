@@ -4,8 +4,8 @@ import {readFileSync} from 'node:fs';
 const profile=readFileSync('README.md','utf8');
 test('responsive skill and project graphics',()=>{
   for(const key of ['connect','harvest','nutrition','skills']){
-    assert.ok(profile.includes('./'+key+'-light.svg'));
-    assert.ok(profile.includes('./'+key+'-dark-mobile.svg'));
+    assert.ok(profile.includes('./motion/'+key+'-light.svg'));
+    assert.ok(profile.includes('./motion/'+key+'-dark-mobile.svg'));
   }
   assert.doesNotMatch(profile,/activity\.svg|snake|\.pdf|mailto:|github\.io/i);
   assert.match(profile,/PiConnect/);
@@ -14,7 +14,7 @@ test('responsive skill and project graphics',()=>{
 });
 for(const mode of ['light','dark','light-mobile','dark-mobile']) {
   test(mode+' uses a self-contained header and respects reduced motion',()=>{
-    const name='rail-'+mode+'.svg';
+    const name='motion/rail-'+mode+'.svg';
     assert.ok(profile.includes('./'+name));
     const art=readFileSync(name,'utf8');
     assert.match(art,/prefers-reduced-motion:reduce/);

@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./rail-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="./rail-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./rail-dark.svg">
-  <img width="100%" src="./rail-light.svg" alt="Likith G · Bengaluru, India · Java, full stack and applied machine learning">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./motion/rail-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./motion/rail-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./motion/rail-dark.svg">
+  <img width="100%" src="./motion/rail-light.svg" alt="Likith G · Bengaluru, India · Java, full stack and applied machine learning">
 </picture>
 
 I’m a computer science student at **Bangalore Institute of Technology**, graduating in 2027. I build software for connected devices and use computer vision to study food quality and nutrition.
@@ -15,10 +15,10 @@ I’m a computer science student at **Bangalore Institute of Technology**, gradu
 
 <a href="https://github.com/likithg2/PiConnect">
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./connect-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="./connect-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./connect-dark.svg">
-  <img width="100%" src="./connect-light.svg" alt="PiConnect · Kotlin, SSH and SFTP · Open repository">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./motion/connect-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./motion/connect-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./motion/connect-dark.svg">
+  <img width="100%" src="./motion/connect-light.svg" alt="PiConnect · Kotlin, SSH and SFTP · Open repository">
 </picture>
 </a>
 
@@ -28,10 +28,10 @@ I built two-way file transfers with live progress for PiConnect, an app for cont
 
 <a href="https://github.com/likithg2/AgriShield">
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./harvest-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="./harvest-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./harvest-dark.svg">
-  <img width="100%" src="./harvest-light.svg" alt="AgriShield · Computer vision and FastAPI · Open repository">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./motion/harvest-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./motion/harvest-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./motion/harvest-dark.svg">
+  <img width="100%" src="./motion/harvest-light.svg" alt="AgriShield · Computer vision and FastAPI · Open repository">
 </picture>
 </a>
 
@@ -39,10 +39,10 @@ I trained MobileNetV2 on 4,680 images to distinguish fresh vegetables from spoil
 
 <a href="https://github.com/likithg2/NutriVisionAI">
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./nutrition-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="./nutrition-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./nutrition-dark.svg">
-  <img width="100%" src="./nutrition-light.svg" alt="NutriVision AI · React and Node.js · Open repository">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./motion/nutrition-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./motion/nutrition-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./motion/nutrition-dark.svg">
+  <img width="100%" src="./motion/nutrition-light.svg" alt="NutriVision AI · React and Node.js · Open repository">
 </picture>
 </a>
 
@@ -51,10 +51,10 @@ I connected food image analysis to a meal log and pantry inventory. The app esti
 ### Technical skills
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./skills-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="./skills-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./skills-dark.svg">
-  <img width="100%" src="./skills-light.svg" alt="Java, Python, JavaScript, Kotlin, React, Node.js, FastAPI, Express, SQL, MySQL, MongoDB, Android Studio, TensorFlow, Keras, XGBoost and C">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./motion/skills-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./motion/skills-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./motion/skills-dark.svg">
+  <img width="100%" src="./motion/skills-light.svg" alt="Java, Python, JavaScript, Kotlin, React, Node.js, FastAPI, Express, SQL, MySQL, MongoDB, Android Studio, TensorFlow, Keras, XGBoost and C">
 </picture>
 
 <details>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img">
+<title>NutriVision AI · React · Node.js</title>
+<style>
+@keyframes accent{0%,24%,100%{opacity:.18}12%{opacity:.68}}
+@keyframes travel{0%,15%{stroke-dashoffset:16;opacity:0}27%,57%{opacity:.85}72%,100%{stroke-dashoffset:-98;opacity:0}}
+@keyframes signal{0%,15%,80%,100%{opacity:.42}40%{opacity:1}}
+.accent{animation:accent 7s ease-in-out infinite;opacity:.18}
+.trace{stroke-dasharray:20 110;animation:travel 4s ease-in-out infinite}
+.signal{animation:signal 2.8s ease-in-out infinite}
+@keyframes slide{to{stroke-dashoffset:-100}}
+.transfer{stroke-dasharray:7 18;animation:slide 5s linear infinite}
+.back{animation-direction:reverse}
+@keyframes scan{from{transform:translateX(-82px)}to{transform:translateX(82px)}}
+.scan{animation:scan 2.3s ease-in-out infinite alternate}
+@keyframes measure{from{transform:scaleY(.23)}to{transform:scaleY(1)}}
+.bar{animation:measure 1.8s ease-in-out infinite alternate}
+@keyframes orbit{0%{stroke-dashoffset:0;opacity:.13}30%,100%{stroke-dashoffset:-100;opacity:.13}14%{opacity:1}}
+.orbit{animation:orbit 7s ease-in-out infinite;stroke-dasharray:35 65}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.trace,.orbit{display:none}}
+</style>
+<rect width="1200" height="120" rx="16" fill="#202c32"/>
+<g font-family="Arial,sans-serif" fill="#dfebe7">
+ <g transform="translate(600 60) scale(1)"><g transform="translate(-105 29)"><rect class="bar" x="0" y="-32" width="9" height="32" rx="4" fill="#94abc9" style="animation-delay:-0.00s"/><rect class="bar" x="15" y="-49" width="9" height="49" rx="4" fill="#8bbcb3" style="animation-delay:-0.27s"/><rect class="bar" x="30" y="-35" width="9" height="35" rx="4" fill="#8bbcb3" style="animation-delay:-0.54s"/><rect class="bar" x="45" y="-52" width="9" height="52" rx="4" fill="#94abc9" style="animation-delay:-0.81s"/><rect class="bar" x="60" y="-38" width="9" height="38" rx="4" fill="#8bbcb3" style="animation-delay:-1.08s"/><rect class="bar" x="75" y="-55" width="9" height="55" rx="4" fill="#8bbcb3" style="animation-delay:-1.35s"/><rect class="bar" x="90" y="-41" width="9" height="41" rx="4" fill="#94abc9" style="animation-delay:-1.62s"/><rect class="bar" x="105" y="-58" width="9" height="58" rx="4" fill="#8bbcb3" style="animation-delay:-1.89s"/><rect class="bar" x="120" y="-44" width="9" height="44" rx="4" fill="#8bbcb3" style="animation-delay:-2.16s"/><rect class="bar" x="135" y="-61" width="9" height="61" rx="4" fill="#94abc9" style="animation-delay:-2.43s"/><rect class="bar" x="150" y="-47" width="9" height="47" rx="4" fill="#8bbcb3" style="animation-delay:-2.70s"/><rect class="bar" x="165" y="-33" width="9" height="33" rx="4" fill="#8bbcb3" style="animation-delay:-2.97s"/><rect class="bar" x="180" y="-50" width="9" height="50" rx="4" fill="#94abc9" style="animation-delay:-3.24s"/><rect class="bar" x="195" y="-36" width="9" height="36" rx="4" fill="#8bbcb3" style="animation-delay:-3.51s"/></g></g>
+ <g transform="translate(24 18)" stroke="#afc8c2" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"><path d="M43 9A34 34 0 1 0 77 43H43ZM52 9V34H77Q72 15 52 9Z"/><path d="M43 9A34 34 0 1 0 77 43H43ZM52 9V34H77Q72 15 52 9Z" class="trace" stroke="#94abc9" stroke-width="5" pathLength="100" style="animation-delay:-9s"/></g>
+ <text x="144" y="73" font-family="Georgia,serif" font-size="41">NutriVision AI</text>
+ <text x="1083" y="69" text-anchor="end" fill="#afc8c2" font-size="24">React · Node.js</text>
+ <path transform="translate(1127 43)" d="M5 29L29 5M6 5H29V28" stroke="#afc8c2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

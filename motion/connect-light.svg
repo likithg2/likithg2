@@ -4,13 +4,27 @@
 @keyframes accent{0%,24%,100%{opacity:.18}12%{opacity:.68}}
 @keyframes travel{0%,15%{stroke-dashoffset:16;opacity:0}27%,57%{opacity:.85}72%,100%{stroke-dashoffset:-98;opacity:0}}
 @keyframes signal{0%,15%,80%,100%{opacity:.42}40%{opacity:1}}
-.accent{animation:accent 22s ease-in-out infinite;opacity:.18}
-.trace{stroke-dasharray:16 110;animation:travel 12s ease-in-out infinite}
-.signal{animation:signal 9s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.trace,.accent,.signal{animation:none}.trace{display:none}}
+.accent{animation:accent 7s ease-in-out infinite;opacity:.18}
+.trace{stroke-dasharray:20 110;animation:travel 4s ease-in-out infinite}
+.signal{animation:signal 2.8s ease-in-out infinite}
+@keyframes slide{to{stroke-dashoffset:-100}}
+.transfer{stroke-dasharray:7 18;animation:slide 5s linear infinite}
+.back{animation-direction:reverse}
+@keyframes scan{from{transform:translateX(-82px)}to{transform:translateX(82px)}}
+.scan{animation:scan 2.3s ease-in-out infinite alternate}
+@keyframes measure{from{transform:scaleY(.23)}to{transform:scaleY(1)}}
+.bar{animation:measure 1.8s ease-in-out infinite alternate}
+@keyframes orbit{0%{stroke-dashoffset:0;opacity:.13}30%,100%{stroke-dashoffset:-100;opacity:.13}14%{opacity:1}}
+.orbit{animation:orbit 7s ease-in-out infinite;stroke-dasharray:35 65}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.trace,.orbit{display:none}}
 </style>
 <rect width="1200" height="120" rx="16" fill="#f2f4ee"/>
 <g font-family="Arial,sans-serif" fill="#314745">
+ <g transform="translate(600 60) scale(1)"><g fill="none" stroke-linecap="round">
+ <path stroke="#588e88" opacity=".35" stroke-width="2" d="M-96 -10H96M-96 10H96"/>
+ <path class="transfer" pathLength="100" stroke="#4b6866" stroke-width="7" d="M-96 -10H96"/>
+ <path class="transfer back" pathLength="100" stroke="#657d9a" stroke-width="7" d="M-96 10H96"/>
+ <path stroke="#588e88" stroke-width="4" d="M-109 -20V20M109 -20V20"/></g></g>
  <g transform="translate(24 18)" stroke="#4b6866" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"><rect x="9" y="17" width="32" height="52" rx="6"/><path d="M21 61h8"/>
  <circle cx="26" cy="40" r="3" fill="#4b6866"/>
  <path class="signal" style="animation-delay:-8s" d="M50 32 q7 10 0 20"/><path class="signal" style="animation-delay:-7.3s" d="M59 25 q12 17 0 34"/><path class="signal" style="animation-delay:-6.6s" d="M68 18 q17 24 0 48"/></g>
