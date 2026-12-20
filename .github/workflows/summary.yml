@@ -1,0 +1,42 @@
+name: Refresh profile summary
+on:
+  schedule:
+    - cron: '36 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: profile-summary
+jobs:
+  summary:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          path: site/summary
+          ref: profile-data
+          persist-credentials: false
+      - name: Validate and render public GitHub data
+        run: |
+          node --test
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 https://github.com/likithg2 -o site/pins.html
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 https://github.com/users/likithg2/contributions -o site/calendar.html
+          node summary.mjs --render
+      - name: Publish only changed images
+        working-directory: site/summary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add pulse-light.svg pulse-dark.svg pulse-light-mobile.svg pulse-dark-mobile.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update public pin rotation and contribution totals"
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/profile-data
+          fi

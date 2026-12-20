@@ -1,7 +1,7 @@
 import {writeFileSync} from 'node:fs';
 import {renderWork} from './work-art.mjs';
 
-const themes={
+export const themes={
   light:{paper:'#f2f4ee',mist:'#dce8e5',ink:'#314745',muted:'#4b6866',line:'#588e88',blue:'#657d9a'},
   dark:{paper:'#202c32',mist:'#2b3e44',ink:'#dfebe7',muted:'#afc8c2',line:'#8bbcb3',blue:'#94abc9'}
 };

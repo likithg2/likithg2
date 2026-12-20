@@ -65,3 +65,12 @@ I connected food image analysis to a meal log and pantry inventory. The app esti
 - **Community** · I earned NCC B and C certificates over three years of training and volunteered at Ambition, a 24-hour national hackathon.
 
 </details>
+
+<br>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light.svg" alt="Pinned repositories and public contribution totals over the last 30 days">
+</picture>
