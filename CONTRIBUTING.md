@@ -6,6 +6,6 @@ The technology marks in marks.json come from [Simple Icons 14.15.0](https://gith
 
 Edit design.mjs, regenerate with node design.mjs and check the result with node --test. Keep contact information and private documents out of the repository.
 
-The summary workflow reads public pin names and the last 30 daily contribution counts from GitHub. The rotating name and activity highlight loop continuously, but the underlying data refreshes daily. The small line represents counts by day with a linear scale. Private credentials, commit text and private repository names are never inputs. If parsing fails, the previous dated images stay visible.
+The summary workflow reads public pin names and the last 30 daily contribution counts from GitHub. The rotating name and activity highlight loop continuously, but the underlying data refreshes daily. The snake follows a single trail of green squares representing groups of contributions, with the grouping shown beside the total. No calendar is duplicated. Private credentials, commit text and private repository names are never inputs. If parsing fails, the previous dated images stay visible.
 
 The profile-data branch stores only four rendered summary images. Use the Refresh profile summary workflow on main to update them on demand. For local testing, put the two public HTML responses in site/pins.html and site/calendar.html and run node summary.mjs --render. Never commit the downloaded HTML.
