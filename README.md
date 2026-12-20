@@ -66,21 +66,17 @@ Track up to 29 nutritional indicators and spot pantry items nearing expiry. [Try
 
 </details>
 
-### Pinned repositories
-
-<!-- pins -->
-
-<a href="https://github.com/likithg2/Leetcode-Problems"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./pins/Leetcode-Problems-dark-mobile.svg"><source media="(max-width: 700px)" srcset="./pins/Leetcode-Problems-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./pins/Leetcode-Problems-dark.svg"><img width="49%" src="./pins/Leetcode-Problems-light.svg" alt="Open Leetcode-Problems repository"></picture></a> <a href="https://github.com/likithg2/AgriShield"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./pins/AgriShield-dark-mobile.svg"><source media="(max-width: 700px)" srcset="./pins/AgriShield-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./pins/AgriShield-dark.svg"><img width="49%" src="./pins/AgriShield-light.svg" alt="Open AgriShield repository"></picture></a>
-
-<a href="https://github.com/likithg2/NutriVisionAI"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./pins/NutriVisionAI-dark-mobile.svg"><source media="(max-width: 700px)" srcset="./pins/NutriVisionAI-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./pins/NutriVisionAI-dark.svg"><img width="49%" src="./pins/NutriVisionAI-light.svg" alt="Open NutriVisionAI repository"></picture></a> <a href="https://github.com/likithg2/Portfolio"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./pins/Portfolio-dark-mobile.svg"><source media="(max-width: 700px)" srcset="./pins/Portfolio-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./pins/Portfolio-dark.svg"><img width="49%" src="./pins/Portfolio-light.svg" alt="Open Portfolio repository"></picture></a>
-
-<a href="https://github.com/likithg2/PiConnect"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./pins/PiConnect-dark-mobile.svg"><source media="(max-width: 700px)" srcset="./pins/PiConnect-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./pins/PiConnect-dark.svg"><img width="49%" src="./pins/PiConnect-light.svg" alt="Open PiConnect repository"></picture></a> <a href="https://github.com/likithg2/Smartshelf-AI"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./pins/Smartshelf-AI-dark-mobile.svg"><source media="(max-width: 700px)" srcset="./pins/Smartshelf-AI-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./pins/Smartshelf-AI-dark.svg"><img width="49%" src="./pins/Smartshelf-AI-light.svg" alt="Open Smartshelf-AI repository"></picture></a>
-
-<!-- /pins -->
+<br>
 
 <picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark-mobile.svg">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light.svg" alt="Public contribution totals over the last 30 days">
+  <img width="100%" src="https://raw.githubusercontent.com/likithg2/likithg2/profile-data/pulse-light.svg" alt="Rotating pinned repositories and public contribution totals over the last 30 days">
 </picture>
+
+<!-- pins -->
+
+Open repo <a href="https://github.com/likithg2/Leetcode-Problems" title="Open Leetcode-Problems"><kbd>01</kbd></a> &nbsp; <a href="https://github.com/likithg2/AgriShield" title="Open AgriShield"><kbd>02</kbd></a> &nbsp; <a href="https://github.com/likithg2/NutriVisionAI" title="Open NutriVisionAI"><kbd>03</kbd></a> &nbsp; <a href="https://github.com/likithg2/Portfolio" title="Open Portfolio"><kbd>04</kbd></a> &nbsp; <a href="https://github.com/likithg2/PiConnect" title="Open PiConnect"><kbd>05</kbd></a> &nbsp; <a href="https://github.com/likithg2/Smartshelf-AI" title="Open Smartshelf-AI"><kbd>06</kbd></a>
+
+<!-- /pins -->
