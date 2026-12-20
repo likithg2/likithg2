@@ -1,0 +1,29 @@
+.lg-stage { position:relative }
+.lg-trail { position:absolute; inset:0; pointer-events:none; z-index:1 }
+.lg-trail i { position:absolute; left:0; top:0; width:var(--unit); height:var(--unit);
+  background:linear-gradient(120deg,#83dbc1,#538caf); border-radius:34%;
+  opacity:calc(1 - var(--n)*.085); will-change:transform }
+.lg-trail i:last-child { background:#a8ebce; box-shadow:0 0 0 1px #387a71,0 0 9px #68cca98a }
+.lg-trail i:last-child::before {content:"";position:absolute;inset:27%;border-radius:50%;background:#225951}
+.lg-motion .ContributionCalendar-day { transition:background-color .4s }
+.lg-motion td.lg-eaten:not(:hover,:focus) {background-color:var(--contribution-default-bgColor-0,var(--color-calendar-graph-day-bg,#89989b25))!important}
+@keyframes lg-rim { 0%,55%,100%{box-shadow:inset 0 0 0 1px transparent} 22%{box-shadow:inset 0 0 0 1px #64ac9f,0 4px 14px #52958b20} }
+@keyframes lg-line { from{background-position:140% 0}to{background-position:-40% 0} }
+@keyframes lg-lift {0%,45%,100%{transform:translateY(0)}22%{transform:translateY(-3px)}}
+@keyframes lg-badge {0%,100%{box-shadow:0 0 0 0 #68b9a24d}70%{box-shadow:0 0 0 7px #68b9a200}}
+.lg-motion .pinned-item-list-item:nth-child(2) {--lag:-5s}
+.lg-motion .pinned-item-list-item:nth-child(3) {--lag:-4s}
+.lg-motion .pinned-item-list-item:nth-child(4) {--lag:-3s}
+.lg-motion .pinned-item-list-item:nth-child(5) {--lag:-2s}
+.lg-motion .pinned-item-list-item:nth-child(6) {--lag:-1s}
+.lg-motion .pinned-item-list-item>.Box {position:relative;animation:lg-rim 6s ease-in-out var(--lag,0s) infinite}
+.lg-motion .pinned-item-list-item>.Box::after {content:"";position:absolute;pointer-events:none;bottom:0;left:3%;width:94%;height:2px;
+  background:linear-gradient(90deg,transparent 35%,#629db6 46%,#81ceaf 52%,transparent 65%) 0 0/300% 100%;
+  animation:lg-line 6s linear var(--lag,0s) infinite}
+.lg-motion .pinned-item-list-item .octicon-repo {animation:lg-lift 6s ease-in-out var(--lag,0s) infinite}
+.lg-motion .TimelineItem-badge {animation:lg-badge 3.6s ease-out infinite}
+.lg-motion .TimelineItem-body li:nth-child(3n+1){--lag:-.7s}
+.lg-motion .TimelineItem-body li:nth-child(3n+2){--lag:-1.4s}
+.lg-motion .TimelineItem-body .Progress-item {background-image:linear-gradient(105deg,transparent 35%,#ffffff99 50%,transparent 65%);background-size:300% 100%;animation:lg-line 3s linear var(--lag,0s) infinite}
+.lg-motion .TimelineItem-body .repo-language-color {animation:lg-badge 3s ease-out var(--lag,0s) infinite}
+.lg-motion .TimelineItem-body li .octicon {animation:lg-lift 4s ease-in-out var(--lag,0s) infinite}

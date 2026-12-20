@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Likith G · Profile motion",
+  "version": "1.0.0",
+  "description": "Animate the existing GitHub calendar, pinned cards and activity on Likith G's profile.",
+  "content_scripts": [{
+    "matches": ["https://github.com/likithg2", "https://github.com/likithg2/", "https://github.com/likithg2?*", "https://github.com/likithg2/?*"],
+    "css": ["motion.css"],
+    "js": ["route.js", "motion.js"]
+  }]
+}
