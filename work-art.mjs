@@ -150,6 +150,6 @@ function project(c,mobile,[id,title,tech]) {
  <path transform="translate(${width-73} ${h/2-17})" d="M5 29L29 5M6 5H29V28" stroke="${c.muted}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
 }
 export function renderWork(c,suffix,mobile) {
- writeFileSync('motion/core-'+suffix+'.svg',grid(c,mobile));
+ writeFileSync('motion/skills-live-'+suffix+'.svg',grid(c,mobile));
  for(const item of projects) writeFileSync('motion/'+item[0]+'-'+suffix+'.svg',project(c,mobile,item));
 }

@@ -51,10 +51,10 @@ Track up to 29 nutritional indicators and spot pantry items nearing expiry. [Try
 ### Technical skills
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./motion/core-dark-mobile.svg?v=2">
-  <source media="(max-width: 700px)" srcset="./motion/core-light-mobile.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="./motion/core-dark.svg?v=2">
-  <img width="100%" src="./motion/core-light.svg?v=2" alt="Java, Python, JavaScript, Kotlin, C, SQL, React, Node.js, FastAPI, TensorFlow, MySQL, MongoDB">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./motion/skills-live-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./motion/skills-live-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./motion/skills-live-dark.svg">
+  <img width="100%" src="./motion/skills-live-light.svg" alt="Java, Python, JavaScript, Kotlin, C, SQL, React, Node.js, FastAPI, TensorFlow, MySQL, MongoDB">
 </picture>
 
 <details>

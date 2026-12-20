@@ -3,14 +3,14 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 for(const mode of ['light','dark','light-mobile','dark-mobile']){
   test(mode+' keeps labels still and supports reduced motion',()=>{
-    for(const name of ['connect','harvest','nutrition','core']){
+    for(const name of ['connect','harvest','nutrition','skills-live']){
       const src=readFileSync('motion/'+name+'-'+mode+'.svg','utf8');
       assert.match(src,/prefers-reduced-motion:reduce/);
       assert.match(src,/animation:none/);
-      const effect={connect:'transfer',nutrition:'bar',harvest:'scan',core:'orbit'};
+      const effect={connect:'transfer',nutrition:'bar',harvest:'scan','skills-live':'orbit'};
       assert.ok(src.includes('class="'+effect[name]+'"'));
       assert.doesNotMatch(src,/<text[^>]*class=|<script|<foreignObject|href=/i);
-      if(name==='core') {
+      if(name==='skills-live') {
         for(const key of ['steam','weave','event','fold','clock','query','spin','loop','request','network','swim','grow']){
           assert.ok(src.includes('class="'+key+'"'));
           assert.ok(src.includes('animation:'+key+' '));
