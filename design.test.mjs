@@ -2,8 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const profile=readFileSync('README.md','utf8');
-test('one responsive image and no linked animation widgets',()=>{
-  assert.equal(profile.split('<img ').length,2);
+test('responsive skill and project graphics',()=>{
+  for(const key of ['connect','harvest','nutrition','skills']){
+    assert.ok(profile.includes('./'+key+'-light.svg'));
+    assert.ok(profile.includes('./'+key+'-dark-mobile.svg'));
+  }
   assert.doesNotMatch(profile,/activity\.svg|snake|\.pdf|mailto:|github\.io/i);
   assert.match(profile,/PiConnect/);
   assert.match(profile,/AgriShield/);

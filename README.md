@@ -13,21 +13,49 @@ I’m a computer science student at **Bangalore Institute of Technology**, gradu
 
 **Android Developer Intern · InnovationHub Technologies** &nbsp; · &nbsp; Sep–Nov 2025
 
-I worked on [PiConnect](https://github.com/likithg2/PiConnect), a Kotlin app for controlling a Raspberry Pi from a phone. I built two-way file transfers with live progress and worked on reconnecting interrupted SSH sessions.
+<a href="https://github.com/likithg2/PiConnect">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./connect-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./connect-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./connect-dark.svg">
+  <img width="100%" src="./connect-light.svg" alt="PiConnect · Kotlin, SSH and SFTP · Open repository">
+</picture>
+</a>
+
+I built two-way file transfers with live progress for PiConnect, an app for controlling a Raspberry Pi from a phone. I also worked on reconnecting interrupted SSH sessions.
 
 ### Selected work
 
-**[AgriShield](https://github.com/likithg2/AgriShield)** &nbsp; · &nbsp; [Live demo](https://agrishield-app.vercel.app/)<br>
-I trained MobileNetV2 on 4,680 images to distinguish fresh vegetables from spoiled ones. The model reached **95.94% accuracy** on my evaluation set. I also built the FastAPI backend for predictions, shipments and warehouse tracking.
+<a href="https://github.com/likithg2/AgriShield">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./harvest-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./harvest-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./harvest-dark.svg">
+  <img width="100%" src="./harvest-light.svg" alt="AgriShield · Computer vision and FastAPI · Open repository">
+</picture>
+</a>
 
-**[NutriVision AI](https://github.com/likithg2/NutriVisionAI)** &nbsp; · &nbsp; [Live demo](https://nutrivision-ai-app.vercel.app/)<br>
-I connected food image analysis to a meal log and pantry inventory. The app estimates up to 29 nutritional indicators and flags ingredients within three days of expiry.
+I trained MobileNetV2 on 4,680 images to distinguish fresh vegetables from spoiled ones. The model reached **95.94% accuracy** on my evaluation set. I also built the FastAPI backend for predictions, shipments and warehouse tracking. [Try AgriShield ↗](https://agrishield-app.vercel.app/)
+
+<a href="https://github.com/likithg2/NutriVisionAI">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./nutrition-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./nutrition-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./nutrition-dark.svg">
+  <img width="100%" src="./nutrition-light.svg" alt="NutriVision AI · React and Node.js · Open repository">
+</picture>
+</a>
+
+I connected food image analysis to a meal log and pantry inventory. The app estimates up to 29 nutritional indicators and flags ingredients within three days of expiry. [Try NutriVision AI ↗](https://nutrivision-ai-app.vercel.app/)
 
 ### Technical skills
 
-**Languages** &nbsp; Java, Python, Kotlin, JavaScript, SQL, C<br>
-**Applications** &nbsp; React, Node.js, Express, FastAPI, Android Studio<br>
-**Data and ML** &nbsp; MySQL, MongoDB, TensorFlow, Keras, XGBoost
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./skills-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./skills-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./skills-dark.svg">
+  <img width="100%" src="./skills-light.svg" alt="Java, Python, JavaScript, Kotlin, React, Node.js, FastAPI, Express, SQL, MySQL, MongoDB, Android Studio, TensorFlow, Keras, XGBoost and C">
+</picture>
 
 <details>
 <summary>More about my work and training</summary>
