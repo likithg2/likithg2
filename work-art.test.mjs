@@ -11,6 +11,11 @@ for(const mode of ['light','dark','light-mobile','dark-mobile']){
       assert.ok(src.includes('class="'+effect[name]+'"'));
       assert.doesNotMatch(src,/<text[^>]*class=|<script|<foreignObject|href=/i);
       if(name==='core') {
+        for(const key of ['steam','weave','event','fold','clock','query','spin','loop','request','network','swim','grow']){
+          assert.ok(src.includes('class="'+key+'"'));
+          assert.ok(src.includes('animation:'+key+' '));
+        }
+        assert.ok(src.includes('*{animation:none!important}'));
         assert.equal(src.match(/class="accent"/g).length,12);
         assert.match(src,/Java, Python, JavaScript, Kotlin, C, SQL, React, Node.js, FastAPI, TensorFlow, MySQL, MongoDB/);
         assert.doesNotMatch(src,/undefined|Postman|Vercel|Android Studio/);
