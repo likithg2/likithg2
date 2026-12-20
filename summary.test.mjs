@@ -16,14 +16,11 @@ test('preserve public activity and reject missing or incomplete data',()=>{
   assert.match(svg,/Sample/);
   assert.doesNotMatch(svg,/<script|href=|foreignObject/i);
 });
-
-test('public trail uses a single moving body and bounded contribution groups',()=>{
-  const days=[{date:'2026-12-01',count:119}];
-  for(const mobile of [true,false]){
-    const svg=summary({days,pins:['Example']},themes.light,mobile);
-    assert.equal(svg.match(/class="segment"/g).length,9);
-    assert.equal(svg.match(/class="food"/g).length,24);
-    assert.equal(svg.match(/@keyframes eat/g).length,24);
-    assert.doesNotMatch(svg,/calendar|data-date|<script/i);
+test('summary keeps pins and totals without a snake trail',()=>{
+  for(const phone of [true,false]){
+    const svg=summary({pins:['Example'],days:[{date:'2026-12-20',count:121}]},themes.dark,phone);
+    assert.match(svg,/121 contributions/);
+    assert.match(svg,/rotatePin/);
+    assert.doesNotMatch(svg,/class="(segment|food)"|@keyframes follow/);
   }
 });
