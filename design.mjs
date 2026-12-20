@@ -12,8 +12,23 @@ function ribbon(n) {
   const top=35+205*t;
   return `<path d="M320 ${y} C535 ${y-80}, 570 ${360-230*t}, 718 ${167+t*77} S890 ${top-114}, 1030 ${top+30} S1260 ${228-t*322}, 1380 125"/>`;
 }
+function rail(c,w,h) {
+  const cars=Array.from({length:3},(_,i)=>{
+    const windows=Array.from({length:i===2?5:6},(_,n)=>'<rect x="'+(11+14*n)+'" y="7" width="9" height="7" rx="1.6" fill="'+c.paper+'"/>').join('');
+    return `<g transform="translate(${i*100} 0)">
+      <path fill="${c.muted}" d="${i===2?'M0 5Q0 2 5 2H75Q82 2 89 10L99 20Q102 26 92 26H0Z':'M0 6Q0 2 6 2H92Q98 2 98 6V26H0Z'}"/>
+      ${windows}
+      <path d="M1 19H96" stroke="${c.mist}" stroke-width="2"/>
+      <g fill="${c.ink}"><circle cx="12" cy="27" r="3"/><circle cx="82" cy="27" r="3"/></g>
+    </g>`;
+  }).join('');
+  return `<g transform="translate(0 ${h-41})">
+    <path d="M0 31H${w}M0 36H${w}" stroke="${c.line}" stroke-opacity=".46"/>
+    <g class="train"><g transform="scale(.86 1)">${cars}</g></g>
+  </g>`;
+}
 function banner(c,phone) {
-  const [w,h]=phone?[700,294]:[1200,296];
+  const [w,h]=phone?[700,324]:[1200,318];
   const left=phone?38:63;
   const wave=phone?'translate(249 32) scale(.45 .8)':'translate(0 0)';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img">
@@ -27,7 +42,9 @@ function banner(c,phone) {
 <style>
 @keyframes drift {from{transform:translate(-18px,6px)}to{transform:translate(14px,-9px)}}
 .thread{animation:drift 16s ease-in-out infinite alternate}
-@media(prefers-reduced-motion:reduce){.thread{animation:none}}
+@keyframes cross {from{transform:translateX(-262px)}to{transform:translateX(${w+4}px)}}
+.train{animation:cross ${phone?22:31}s linear infinite;animation-delay:${phone?-15:-21}s;opacity:.82}
+@media(prefers-reduced-motion:reduce){.thread,.train{animation:none}.train{transform:translateX(${w-324}px)}}
 </style>
 </defs>
 <g clip-path="url(#frame)">
@@ -40,7 +57,7 @@ ${Array.from({length:39},(_,i)=>'<g class="thread" style="animation-delay:-'+(i*
 <text x="-4" y="178" fill="${c.ink}" font-size="${phone?94:106}" font-family="Georgia,serif" letter-spacing="-4">Likith G</text>
 <text y="241" font-size="${phone?27:26}" font-family="Arial,sans-serif" fill="${c.muted}">Java   /  Full stack   /  Applied ML</text>
 </g>
-</g></svg>\n`;
+${rail(c,w,h)}</g></svg>\n`;
 }
 
 for(const [theme,colors] of Object.entries(themes)) {

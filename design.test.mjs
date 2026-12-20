@@ -19,6 +19,7 @@ for(const mode of ['light','dark','light-mobile','dark-mobile']) {
     const art=readFileSync(name,'utf8');
     assert.match(art,/prefers-reduced-motion:reduce/);
     assert.match(art,/animation:none/);
+    assert.match(art,/animation:cross \d+s linear infinite/);
     assert.doesNotMatch(art,/Android|<script|<foreignObject|href=/i);
   });
 }
