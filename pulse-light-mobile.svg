@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="290" viewBox="0 0 620 290">
+  <title>Leetcode-Problems, AgriShield, NutriVisionAI, Portfolio, PiConnect, Smartshelf-AI · 114 contributions over 30 days through 2026-12-20</title>
+  <style>
+  @keyframes rotatePin{0%{opacity:0;transform:translateY(6px)}2%,14.500000000000002%{opacity:1;transform:translateY(0)}16.666666666666668%,100%{opacity:0;transform:translateY(-6px)}}
+  @keyframes glide{from{stroke-dashoffset:20}to{stroke-dashoffset:-100}}
+  .repo{opacity:0;animation:rotatePin 42s ease infinite}
+  .r0{opacity:1}
+  .glide{stroke-dasharray:20 110;animation:glide 14s linear infinite}
+  @media(prefers-reduced-motion:reduce){.repo,.glide{animation:none}.glide{display:none}}
+  </style>
+  <rect width="620" height="290" rx="16" fill="#f2f4ee"/>
+  <g font-family="Arial,sans-serif" fill="#314745">
+  <text x="34" y="46" font-family="monospace" letter-spacing="2" fill="#4b6866" font-size="20">PINNED REPOSITORIES</text>
+  <g transform="translate(35 78)" fill="none" stroke="#4b6866" stroke-width="2.6" stroke-linejoin="round"><path d="M5 1H30V29H5Q0 29 0 24V6Q0 1 5 1ZM1 24Q1 20 6 20H30M8 7V14"/><path d="M9 26V36L14 32L19 36V26" fill="#f2f4ee"/></g>
+  <text class="repo r0" style="animation-delay:-43s" x="80" y="104" font-size="30">Leetcode-Problems</text><text class="repo r1" style="animation-delay:-36s" x="80" y="104" font-size="30">AgriShield</text><text class="repo r2" style="animation-delay:-29s" x="80" y="104" font-size="30">NutriVisionAI</text><text class="repo r3" style="animation-delay:-22s" x="80" y="104" font-size="30">Portfolio</text><text class="repo r4" style="animation-delay:-15s" x="80" y="104" font-size="30">PiConnect</text><text class="repo r5" style="animation-delay:-8s" x="80" y="104" font-size="30">Smartshelf-AI</text>
+  <path d="M34 145H586" stroke="#588e88" opacity=".38"/>
+  <g transform="translate(34 144)">
+  <text y="46" font-family="monospace" letter-spacing="1.5" fill="#4b6866" font-size="20">30 DAYS · THROUGH 2026-12-20</text>
+  <text y="102" font-size="30">114 contributions</text>
+  <g transform="translate(285 69)" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <path d="M0 35 L7 37.31578947368421 L14 46 L21 46 L28 46 L35 46 L42 46 L49 46 L56 46 L63 46 L70 46 L77 46 L84 46 L91 46 L98 46 L105 46 L112 46 L119 46 L126 46 L133 46 L140 46 L147 46 L154 46 L161 46 L168 46 L175 46 L182 46 L189 46 L196 2 L203 43.68421052631579" opacity=".43" stroke="#588e88" stroke-width="3"/>
+  <path class="glide" d="M0 35 L7 37.31578947368421 L14 46 L21 46 L28 46 L35 46 L42 46 L49 46 L56 46 L63 46 L70 46 L77 46 L84 46 L91 46 L98 46 L105 46 L112 46 L119 46 L126 46 L133 46 L140 46 L147 46 L154 46 L161 46 L168 46 L175 46 L182 46 L189 46 L196 2 L203 43.68421052631579" pathLength="100" stroke="#4b6866" stroke-width="3"/>
+  </g></g></g></svg>
